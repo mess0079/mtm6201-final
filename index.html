@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- This makes the website responsive so it adapts to mobile, tablet, and desktop screens -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Riverdale Community Center</title>
+
+  <!-- Bootstrap is used to help with layout, grid system, and ready-made components -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- This connects my custom CSS file to style the website -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<!-- HEADER: This section contains the navigation bar and logo -->
+<header>
+<nav class="navbar navbar-expand-lg bg-light">
+  <div class="container">
+
+    <!-- Logo section: image + text used to represent the brand -->
+    <a class="navbar-brand" href="index.html">
+      <img src="images/logo.png" class="logo-img">
+      <div class="logo-text">
+        <div class="fw-bold">Riverdale</div>
+        <small>Community Center</small>
+      </div>
+    </a>
+
+    <!-- Button for mobile view to open/close the navigation menu -->
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      ☰
+    </button>
+
+    <!-- Navigation menu with links to different pages -->
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+
+        <!-- Home page link -->
+        <li class="nav-item">
+          <a class="nav-link active" href="index.html">Home</a>
+        </li>
+
+        <!-- Programs page link -->
+        <li class="nav-item">
+          <a class="nav-link" href="programs.html">Programs</a>
+        </li>
+
+        <!-- Placeholder for future Schedule page -->
+        <li class="nav-item">
+          <a class="nav-link" href="#">Schedule</a>
+        </li>
+
+        <!-- Placeholder for future About page -->
+        <li class="nav-item">
+          <a class="nav-link" href="#">About</a>
+        </li>
+      </ul>
+
+      <!-- Register button encourages users to sign up -->
+      <a class="btn btn-success ms-3">Register</a>
+    </div>
+  </div>
+</nav>
+</header>
+
+<!-- HERO SECTION: Main banner to welcome users -->
+<section class="hero text-white text-center d-flex align-items-center">
+  <div class="container">
+
+    <!-- Main heading to introduce the website -->
+    <h1>Welcome to Riverdale Community Center</h1>
+
+    <!-- Short description explaining the purpose -->
+    <p>
+      Helping families stay active and confident when registering for recreation programs.
+    </p>
+
+    <!-- Buttons to guide users to important actions -->
+    <a href="#" class="btn btn-primary me-2">Register Now</a>
+    <a href="programs.html" class="btn btn-light">View Programs</a>
+  </div>
+</section>
+
+<!-- FEATURED PROGRAMS SECTION: Displays main programs using cards -->
+<section class="container my-5">
+
+  <!-- Section title -->
+  <h2 class="text-center mb-4 fw-bold">Featured Programs</h2>
+
+  <div class="row">
+
+    <!-- Card 1: Swimming -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card">
+        <img src="images/swiming.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Swimming & Lessons</h5>
+          <p>Learn essential water safety and swimming skills</p>
+
+          <!-- Link to detailed page -->
+          <a href="program-details.html" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2: Arts -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card">
+        <img src="images/arts.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Arts & Crafts</h5>
+          <p>Explore creativity through fun art classes</p>
+
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3: Fitness -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card">
+        <img src="images/fitness.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Fitness Programs</h5>
+          <p>Get fit and stay healthy with our classes</p>
+
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 4: Events -->
+    <div class="col-12 col-md-6 col-lg-3">
+      <div class="card">
+        <img src="images/event.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Community Events</h5>
+          <p>Connect with neighbours at our events</p>
+
+          <a href="#" class="btn btn-primary">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER: Bottom section with info and links -->
+<footer class="bg-light text-center p-4">
+
+  <!-- Copyright text -->
+  <p class="mb-1">© 2026 Community Center</p>
+
+  <!-- Useful links -->
+  <div>
+    <a href="#" class="me-3">Programs</a>
+    <a href="#" class="me-3">Contact</a>
+    <a href="#">Privacy</a>
+  </div>
+</footer>
+
+</body>
+</html>

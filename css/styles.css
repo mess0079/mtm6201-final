@@ -1,0 +1,79 @@
+/* HERO SECTION: This creates the background image with a dark overlay */
+.hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), /* dark overlay for readability */
+    url('../images/hero.jpg') center/cover no-repeat; /* image centered and covers the area */
+  height: 200px; /* controls the height of the hero section */
+}
+
+/* CARDS: This styles the program cards */
+.card {
+  border: none; /* removes default border */
+  border-radius: 12px; /* rounded corners */
+  overflow: hidden; /* keeps content inside rounded edges */
+  transition: 0.3s; /* smooth animation */
+}
+
+/* CARD HOVER EFFECT: Adds movement when user hovers */
+.card:hover {
+  transform: translateY(-5px); /* moves card slightly up */
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* adds shadow for depth */
+}
+
+/* HERO TEXT: Adds shadow to text so it is easier to read on image */
+.hero h1 {
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* COLORS: CSS variables to keep colors consistent */
+:root {
+  --main-color: #2a6fdb; /* primary blue color */
+  --secondary-color: #198754; /* green color for buttons */
+}
+
+/* PRIMARY BUTTON STYLE */
+.btn-primary {
+  background-color: var(--main-color); /* uses variable */
+  border: none;
+}
+
+/* SUCCESS BUTTON STYLE */
+.btn-success {
+  background-color: var(--secondary-color); /* uses variable */
+}
+
+/* NAVBAR LOGO: Aligns logo and text nicely */
+.navbar-brand {
+  display: flex; /* places logo and text in one row */
+  align-items: center; /* vertical alignment */
+  gap: 10px; /* space between logo and text */
+}
+
+/* LOGO IMAGE: Controls logo size */
+.logo-img {
+  height: 60px; /* balanced size for navbar */
+}
+
+/* LOGO TEXT: Controls spacing between lines */
+.logo-text {
+  line-height: 1.1; /* reduces space between lines */
+}
+
+/* MAIN TITLE (Riverdale) */
+.logo-text .fw-bold {
+  font-size: 20px;
+}
+
+/* SMALL TEXT (Community Center) */
+.logo-text small {
+  font-size: 13px;
+  color: #555; /* light grey color */
+}
+
+/* PROGRAM DETAILS HERO: Smaller banner for detail page */
+.program-hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('../images/hero.jpg') center/cover no-repeat;
+  height: 200px; /* smaller than homepage hero */
+}
